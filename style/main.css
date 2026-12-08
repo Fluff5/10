@@ -586,6 +586,9 @@ hr {
   .tile.tile-21 .tile-inner {
     color: #241408;
     background: #51e765; }
+  .tile.tile--21 .tile-inner {
+    color: #f9f6f2;
+    background: #bd4e0d; }
   .tile.tile-23 .tile-inner {
     color: #56076f;
     background: #e3617e; }
@@ -670,6 +673,9 @@ hr {
   .tile.tile-46 .tile-inner {
     color: #1c1c05;
     background: #fb6318; }
+  .tile.tile-47 .tile-inner {
+    color: #53ff52;
+    background: #8300a3; }
   .tile.tile-48 .tile-inner {
     color: #17b496;
     background: #856f62; }
@@ -724,6 +730,9 @@ hr {
   .tile.tile-66 .tile-inner {
     color: #4a055f;
     background: #7c8443; }
+  .tile.tile-67 .tile-inner {
+    color: #027421;
+    background: #052a11; }
   .tile.tile-68 .tile-inner {
     color: #1d6a51;
     background: #c38896; }
@@ -748,6 +757,9 @@ hr {
   .tile.tile--75 .tile-inner {
     color: #95fdf5;
     background: #94c3bc; }
+  .tile.tile-76 .tile-inner {
+    color: #1a57e7;
+    background: #190054; }
   .tile.tile-79 .tile-inner {
     color: #4b4092;
     background: #e3e298; }
